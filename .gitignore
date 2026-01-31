@@ -1,0 +1,6 @@
+# Ignore model serialization files
+*.onnx
+*.engine
+*.bin
+sparse_cuda_ops_test/*
+old_*
